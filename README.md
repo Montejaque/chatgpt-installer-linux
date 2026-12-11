@@ -56,11 +56,6 @@ La AppImage se compila en GitHub Actions. El gestor no ejecuta sudo, no instala 
 
 GitHub Actions compila la AppImage, genera la guía PDF, calcula SHA256 y publica los archivos en un GitHub Release cuando se actualiza main.
 
-## Fuente oficial
-
-- Codex CLI: https://github.com/openai/codex
-- Instalación oficial: https://chatgpt.com/codex/install.sh
-- Documentación: https://developers.openai.com/codex
 
 ## Autoría
 
